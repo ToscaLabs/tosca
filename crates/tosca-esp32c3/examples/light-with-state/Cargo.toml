@@ -15,7 +15,7 @@ tosca-esp32c3 = { path = "../../", version = "0.2.0" }
 
 # Embassy framework
 embassy-executor = { version = "0.10.0", features = ["log"] }
-embassy-sync = "0.8.0"
+embassy-sync = "0.9.0"
 embassy-time = { version = "0.5.1", features = ["log"] }
 
 # ESP dependencies
